@@ -1,0 +1,11 @@
+{
+    "development": {
+      "username": "root",
+      "password": "root123",
+      "database": "exam",
+      "host": "mysql",
+      "dialect": "mysql",
+      "port": 3306
+    }
+  }
+  
